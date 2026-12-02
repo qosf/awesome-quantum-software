@@ -292,6 +292,9 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 - [TKET](https://github.com/CQCL/tket) - C++ library for placement, routing, and optimization of quantum circuits (developed by Quantinuum).
 - [tweedledum](https://github.com/boschmitt/tweedledum) - C++17 library for analysis, compilation/synthesis, and optimization of quantum circuits.
 
+**JavaScript**
+- [Wigner bench](https://github.com/mikech76/qutip-wigner) - Browser implementation of `qutip.wigner`'s Clenshaw recursion with a live 3D surface and CSV/JSON/SVG export, checked against QuTiP.
+
 **Mathematica**
 - [UniversalQCompiler](https://github.com/Q-Compiler/UniversalQCompiler) - Synthesis of isometries (including unitaries and state preparation), channels and POVMs.
 
