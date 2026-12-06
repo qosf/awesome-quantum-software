@@ -386,6 +386,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 - [Qash-QKDC](https://github.com/TimeMelt/qash-qkdc) - [Hashing algorithms/circuits](https://timemelt.itch.io/qash-qkdc) powered by quantum operations.
 - [Qashchain](https://github.com/TimeMelt/qashchain) - [Quantum blockchain](https://timemelt.itch.io/qashchain) based on [qash-qkdc](https://github.com/TimeMelt/qash-qkdc) circuits.
 - [QRL](https://github.com/theQRL/QRL/) - [Quantum Resistant Ledger](https://theqrl.org/) utilizing hash-based one-time merkle tree signature scheme instead of ECDSA.
+- [Q-Crypto](https://github.com/Quantova/Q-Crypto) - Rust ML-KEM, ML-DSA and SLH-DSA, tested against NIST ACVP vectors.
 
 ## Experimental quantum computing
 
