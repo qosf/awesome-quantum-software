@@ -299,6 +299,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 - [QuantumCircuitOpt.jl](https://github.com/harshangrjn/QuantumCircuitOpt.jl) - Julia package for provably optimal decompositions and compilations of quantum circuits
 
 **Python**
+- [AncillaQ](https://github.com/almond-lab/AncillaQ) - Quantum circuit co-design, algebraic representation discovery, and Toffoli/qubit optimization toolkit from [Almond Quantum](https://almond.org).
 - [Arline Benchmarks](https://github.com/ArlineQ/arline_benchmarks) - Automated benchmarking platform for quantum compilers, quantum hardware and quantum algorithms.
 - [BQSKit](https://github.com/BQSKit) - Berkeley Quantum Synthesis Toolkit is an optimizing quantum compiler and related tool-set.
 - [CleitonForge](https://github.com/cleitonaugusto/CleitonForge) - Differential fuzzer for quantum compilers and simulators (Rust + Python), with a shrinker and an exact-operator oracle.
