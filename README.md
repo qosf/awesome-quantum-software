@@ -198,6 +198,10 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 **Swift**
 - [SwiftQuantumComputing](https://github.com/indisoluble/SwiftQuantumComputing) - Quantum circuit simulator with a bit of genetic programming.
 
+**V**
+
+- [VQL](https://github.com/vlang-science/vql) - Pure-V quantum computing library with state-vector, stabilizer, MPS and QEC simulators.
+
 ## Quantum Analog Hamiltonian
 
 - [Bloqade](https://github.com/QuEraComputing/Bloqade.jl) - Package for the quantum computation and quantum simulation based on the neutral-atom architecture.
