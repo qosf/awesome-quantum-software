@@ -387,6 +387,9 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 - [Qashchain](https://github.com/TimeMelt/qashchain) - [Quantum blockchain](https://timemelt.itch.io/qashchain) based on [qash-qkdc](https://github.com/TimeMelt/qash-qkdc) circuits.
 - [QRL](https://github.com/theQRL/QRL/) - [Quantum Resistant Ledger](https://theqrl.org/) utilizing hash-based one-time merkle tree signature scheme instead of ECDSA.
 
+**Rust**
+- [Abri](https://github.com/bhesaniaaarish/abri) - Hybrid post-quantum encryption and signatures combining ML-KEM, FrodoKEM, HQC and P-384, built to keep data confidential if any single public-key algorithm breaks.
+
 ## Experimental quantum computing
 
 **Julia**
