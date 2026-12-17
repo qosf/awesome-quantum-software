@@ -15,7 +15,8 @@ Clone this repository into your qBraid account:
 [<img src="https://qbraid-static.s3.amazonaws.com/logos/Launch_on_qBraid_white.png" width="150">](https://account.qbraid.com?gitHubUrl=https://github.com/qosf/awesome-quantum-software.git)
 
 ## Contents
-- [Quantum full-stack libraries](#quantum-full-stack-libraries)
+- [Quan
+- tum full-stack libraries](#quantum-full-stack-libraries)
 - [Quantum simulators](#quantum-simulators)
 - [Quantum analog Hamiltonian](#quantum-analog-hamiltonian)
 - [Quantum annealing](#quantum-annealing)
