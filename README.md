@@ -21,7 +21,7 @@ Clone this repository into your qBraid account:
 - [Quantum analog Hamiltonian](#quantum-analog-hamiltonian)
 - [Quantum annealing](#quantum-annealing)
 - [Quantum algorithms](#quantum-algorithms)
-- [Quantum compilers](#quantum-compilers)
+- [Quantum compilers](#uantum-compilers)
 - [Quantum converters](#quantum-converters)
 - [Quantum assembly](#quantum-assembly)
 - [Quantum control](#quantum-control)
