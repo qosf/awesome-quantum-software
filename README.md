@@ -15,13 +15,12 @@ Clone this repository into your qBraid account:
 [<img src="https://qbraid-static.s3.amazonaws.com/logos/Launch_on_qBraid_white.png" width="150">](https://account.qbraid.com?gitHubUrl=https://github.com/qosf/awesome-quantum-software.git)
 
 ## Contents
-- [Quan
-- tum full-stack libraries](#quantum-full-stack-libraries)
+- [Quantum full-stack libraries](#quantum-full-stack-libraries)
 - [Quantum simulators](#quantum-simulators)
 - [Quantum analog Hamiltonian](#quantum-analog-hamiltonian)
 - [Quantum annealing](#quantum-annealing)
 - [Quantum algorithms](#quantum-algorithms)
-- [Quantum compilers](#uantum-compilers)
+- [Quantum compilers](#quantum-compilers)
 - [Quantum converters](#quantum-converters)
 - [Quantum assembly](#quantum-assembly)
 - [Quantum control](#quantum-control)
@@ -313,7 +312,8 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 - [QGL2 Compiler](https://github.com/BBN-Q/pyqgl2) - Language compiler for imperative Quantum Gate Language ([QGL](https://github.com/BBN-Q/QGL)).
 - [Qiskit Terra](https://github.com/Qiskit/qiskit-terra) - Python library for quantum circuit rewriting and optimization (supported by IBM).
 - [Qiskit ZX transpiler](https://github.com/dlyongemallo/qiskit-zx-transpiler) - Transpiler pass for Qiskit which uses ZX-calculus for circuit optimization.
-- [Qlasskit](https://github.com/dakk/qlasskit) - Compiler from Python language to quantum circuits and binary quadratic models.- [QLOOM](https://github.com/nazeeh111/QLOOM) - Verified quantum circuit compilation with graph-aware, budgeted learned search and numerically checked exports.
+- [Qlasskit](https://github.com/dakk/qlasskit) - Compiler from Python language to quantum circuits and binary quadratic models.
+- [QLOOM](https://github.com/nazeeh111/QLOOM) - Verified quantum circuit compilation with graph-aware, budgeted learned search and numerically checked exports.
 - [Qubiter](https://github.com/artiste-qb-net/qubiter) - Quantum compiler with Python wrapper for [LAPACK's CS Decomposition](http://www.netlib.org/lapack/README-CSD.html) to build a binary tree of matrices.
 - [SAT Circuits Engine](https://github.com/ohadlev77/sat-circuits-engine) - Qiskit-based high-level quantum circuits synthesis engine for n-SAT problems.
 - [UCC](https://github.com/unitaryfoundation/ucc/) - Unitary Compiler Collection: frontend-agnostic open-source quantum compiler developed by Unitary Foundation.
