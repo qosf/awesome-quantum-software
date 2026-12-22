@@ -383,7 +383,9 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 - [TQ42 Cryptography](https://github.com/terra-quantum-public/tq42-pqc-oss) - Post-quantum algorithms, hash functions, digital signature, key encapsulation mechanism, PRNG, and key management functions.
 
 **Python**
+- [CBOM Validator](https://github.com/QuantumGenieAI/cbom-validator) - Offline CLI that validates CycloneDX 1.6 and 1.7 cryptographic bills of materials.
 - [Crypto-Vinaigrette](https://github.com/aditisrinivas97/Crypto-Vinaigrette) - Quantum-resistant asymmetric key generation tool for digital signatures.
+- [PQC TLS Checker](https://github.com/QuantumGenieAI/pqc-tls-checker) - Classifies TLS key exchange from OpenSSL transcripts as classical, hybrid ML-KEM or post-quantum.
 - [Qash-QKDC](https://github.com/TimeMelt/qash-qkdc) - [Hashing algorithms/circuits](https://timemelt.itch.io/qash-qkdc) powered by quantum operations.
 - [Qashchain](https://github.com/TimeMelt/qashchain) - [Quantum blockchain](https://timemelt.itch.io/qashchain) based on [qash-qkdc](https://github.com/TimeMelt/qash-qkdc) circuits.
 - [QRL](https://github.com/theQRL/QRL/) - [Quantum Resistant Ledger](https://theqrl.org/) utilizing hash-based one-time merkle tree signature scheme instead of ECDSA.
