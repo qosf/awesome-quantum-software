@@ -472,6 +472,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 - [IBM Q bot](https://github.com/RQC-QApp/QuantumComputingBot) - Bot for Slack and Telegram to monitor the load of IBM Q quantum computers.
 - [MQT Bench](https://github.com/cda-tum/mqt-bench) - Quantum circuit benchmark suite providing benchmark algorithms for different compilation levels. Web application hosted at https://www.cda.cit.tum.de/mqtbench/. Also available via the [`mqt.bench`](https://pypi.org/p/mqt.bench) Python package.
 - [MQT Problem Solver](https://github.com/cda-tum/mqt-problemsolver) - Automated Framework for Realizing Quantum Computing Solutions.
+- [NoiseVault](https://github.com/dvgyl/noisevault) - Portable dated quantum device calibration profiles with cross-simulator noise exports (Qiskit, Cirq, PennyLane, Stim), approximation reports, and hardware-count scoring ([PyPI](https://pypi.org/project/noisevault/), [docs](https://dvgyl.github.io/noisevault/)).
 - [orqviz](https://github.com/zapatacomputing/orqviz) - Library to easily visualize the loss landscape of variational quantum algorithms.
 - [PauLie](https://github.com/QPauLie/PauLie) - Library for studying algebraic properties of quantum systems, in particular the dynamical Lie algebra of Pauli string generated dynamics.
 - [pulsemaker](https://github.com/adgt/pulsemaker) - Python widget library for designing pulses and pulse schedules for quantum computing hardware.
