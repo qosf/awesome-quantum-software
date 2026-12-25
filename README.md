@@ -310,6 +310,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 - [NchooseK](https://github.com/lanl/NchooseK) - Constraint-programming system that compiles to both circuit-model quantum computers and quantum annealers.
 - [PyZX](https://github.com/Quantomatic/pyzx) - Python library for quantum circuit rewriting and optimisation using the ZX-calculus.
 - [QEDA](https://github.com/Spooky-Manufacturing/QEDA) - Quantum electronic design automation software for optical circuits using QASM.
+- [QForge](https://github.com/nazeeh111/QForge) - Compiler for signed fixed-point quantum arithmetic that emits reversible circuits and certificates that can be checked without rerunning the optimizer.
 - [QGL2 Compiler](https://github.com/BBN-Q/pyqgl2) - Language compiler for imperative Quantum Gate Language ([QGL](https://github.com/BBN-Q/QGL)).
 - [Qiskit Terra](https://github.com/Qiskit/qiskit-terra) - Python library for quantum circuit rewriting and optimization (supported by IBM).
 - [Qiskit ZX transpiler](https://github.com/dlyongemallo/qiskit-zx-transpiler) - Transpiler pass for Qiskit which uses ZX-calculus for circuit optimization.
