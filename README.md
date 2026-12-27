@@ -320,6 +320,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **Rust**
 - [LIFT](https://github.com/rustnew/Lift) - Unified compiler framework for AI and quantum computing; its quantum front covers gate decomposition, noise-aware scheduling, qubit layout mapping, real qubit routing (SWAP + BFS), and OpenQASM 3.0 export. Published on [crates.io](https://crates.io/crates/lift-core).
+- [QCLang](https://github.com/Asmodeus14/qclang) - Programming language that compiles to OpenQASM 3 and checks, by exact simulation on every build, that functions do what they promise.
 - [TKET2](https://github.com/CQCL/tket2) - Rewrite based toolkit for optimization of quantum programs (version 2 of the [TKET](https://github.com/CQCL/tket) quantum compiler).
 
 **Common Lisp**
