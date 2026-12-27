@@ -343,6 +343,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 
 **Python**
 - [C3](https://github.com/q-optimize/c3) - Open-loop, closed-loop and automated Control, Calibration and Characterization of quantum devices.
+- [CUDA-Q Pulse](https://github.com/NVIDIA/cudaq-pulse) - Python library and compiler for pulse-level quantum control in the NVIDIA CUDA-Q platform: Python pulse kernels lowered through MLIR to control system binaries or simulated on NVIDIA GPUs.
 - [gradpulse](https://github.com/PureStateLabs/gradpulse) - Differentiable, multi-solver-validated pulse optimizer for open-system superconducting-gate fidelities.
 - [Krotov](https://github.com/qucontrol/krotov) - Python implementation of Krotov's method for quantum optimal control.
 - [Qibo](https://github.com/qiboteam/qibo) - Qibo provides a platform agnostic quantum hardware control module with drivers for multiple instruments.
