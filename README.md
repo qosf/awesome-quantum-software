@@ -140,6 +140,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 - [Quantum JavaScript (Q.js)](https://quantumjavascript.app/) - Drag-and-drop circuit editor, simulator, documented API, text-as-circuit DSL, concept primers.
 - [Quantum-computing-playground](https://github.com/gwroblew/Quantum-Computing-Playground) - Browser-based simple IDE interface to run, visualize and debug quantum programs.
 - [Quantum tensors](https://github.com/Quantum-Game/quantum-tensors) - JavaScript / TypeScript package for sparse tensor operations on complex numbers for quantum computing.
+- [VOCE Quantum SDK](https://github.com/voceassociation/github/tree/main/quantum-sdk) - Small-graph QAOA state-vector evaluation with classical baselines and portable OpenQASM 2.0 export.
 
 **Julia**
 - [BosonSampling.jl](https://github.com/benoitseron/BosonSampling.jl) - Efficient simulation of multiphoton interference.
