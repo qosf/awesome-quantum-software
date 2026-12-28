@@ -124,6 +124,9 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 - [tweedledum](https://github.com/boschmitt/tweedledum) - Library for synthesis, compilation, and optimization of quantum circuits.
 
 
+**C#**
+- [Qubit.NET](https://github.com/InfoTCube/Qubit.NET) - State-vector circuit simulator for .NET and Unity with mid-circuit measurement and OpenQASM 2.0 export.
+
 **F#**
 - [Liqui|>](http://stationq.github.io/Liquid/) - Toolsuite for quantum simulation developed by [Microsoft QuArC](https://www.microsoft.com/en-us/research/group/quantum-architectures-and-computation-group-quarc/).
 
