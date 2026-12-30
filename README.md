@@ -384,6 +384,7 @@ For a curated list of learning resources please check out [desireevl's repo](htt
 - [TQ42 Cryptography](https://github.com/terra-quantum-public/tq42-pqc-oss) - Post-quantum algorithms, hash functions, digital signature, key encapsulation mechanism, PRNG, and key management functions.
 
 **Python**
+- [bb84-qkd-stack](https://github.com/MEMPHIZINHOOO/bb84-qkd-stack) - End-to-end BB84 quantum key distribution software stack implemented and experimentally tested on a real photonic QKD system over optical fibre, including Cascade reconciliation, privacy amplification and encrypted communications.
 - [Crypto-Vinaigrette](https://github.com/aditisrinivas97/Crypto-Vinaigrette) - Quantum-resistant asymmetric key generation tool for digital signatures.
 - [Qash-QKDC](https://github.com/TimeMelt/qash-qkdc) - [Hashing algorithms/circuits](https://timemelt.itch.io/qash-qkdc) powered by quantum operations.
 - [Qashchain](https://github.com/TimeMelt/qashchain) - [Quantum blockchain](https://timemelt.itch.io/qashchain) based on [qash-qkdc](https://github.com/TimeMelt/qash-qkdc) circuits.
